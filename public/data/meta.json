@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-23T19:48:00.659Z",
- "lastPriceDate": "2026-12-23",
+ "generatedAt": "2026-12-24T19:45:51.272Z",
+ "lastPriceDate": "2026-12-24",
  "backfill": {
   "done": true,
   "oldest": "2021-11-15"
@@ -64,12 +64,11 @@
   "fred": 8,
   "worldbank": 2,
   "imf": 1,
-  "gdelt": 11,
-  "sec": 3,
-  "gemini": 67,
-  "gnews": 51
+  "gdelt": 24,
+  "gemini": 56,
+  "gnews": 50
  },
- "requests": 153,
+ "requests": 151,
  "failures": [
   {
    "source": "gdelt",
@@ -78,332 +77,235 @@
    "ok": false,
    "ms": 9995,
    "message": "fetch failed",
-   "at": "2026-12-23T19:36:12.215Z"
+   "at": "2026-12-24T19:31:23.564Z"
   },
   {
    "source": "gdelt",
    "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(%22Sensex%22%20OR%20%22Nifty%22)%20(stocks%20OR%20market)%20sourcelang%3Aenglish&mode=artlist&maxrecords=30&format=json&sort=datedesc&timespan=2d",
-   "status": 429,
+   "status": 0,
    "ok": false,
-   "ms": 11059,
-   "message": "Too Many Requests Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/. For trend analysis, please see our daily newslet",
-   "at": "2026-12-23T19:36:38.281Z"
+   "ms": 10494,
+   "message": "fetch failed",
+   "at": "2026-12-24T19:31:49.073Z"
   },
   {
    "source": "gemini",
    "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:generateContent",
    "status": 429,
    "ok": false,
-   "ms": 111,
+   "ms": 109,
    "message": "Too Many Requests { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \", \"status\": \"",
-   "at": "2026-12-23T19:36:39.548Z"
+   "at": "2026-12-24T19:31:49.185Z"
   },
   {
    "source": "gemini",
    "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
    "status": 429,
    "ok": false,
-   "ms": 97,
+   "ms": 84,
    "message": "Too Many Requests { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \", \"status\": \"",
-   "at": "2026-12-23T19:36:46.037Z"
+   "at": "2026-12-24T19:31:55.661Z"
   },
   {
    "source": "gemini",
    "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent",
    "status": 429,
    "ok": false,
-   "ms": 106,
+   "ms": 92,
    "message": "Too Many Requests { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \", \"status\": \"",
-   "at": "2026-12-23T19:36:52.545Z"
+   "at": "2026-12-24T19:32:02.170Z"
   },
   {
    "source": "gdelt",
    "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(%22Adani%20Enterprises%20.%22%20OR%20%22Adani%20Ports%20and%20Special%20Economic%20Zone%20.%22%20OR%20%22Apollo%20Hospitals%20Enterprise%20.%22%20OR%20%22Asian%20Paints%20.%22%20OR%20%22Axis%20Bank%20.%22)%20sourcelang%3Aenglish&mode=artlist&maxrecords=250&format=json&sort=datedesc&timespan=14d",
    "status": 0,
    "ok": false,
-   "ms": 10388,
+   "ms": 10399,
    "message": "fetch failed",
-   "at": "2026-12-23T19:37:02.934Z"
+   "at": "2026-12-24T19:32:12.570Z"
   },
   {
    "source": "gdelt",
    "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(%22Adani%20Enterprises%20.%22%20OR%20%22Adani%20Ports%20and%20Special%20Economic%20Zone%20.%22%20OR%20%22Apollo%20Hospitals%20Enterprise%20.%22%20OR%20%22Asian%20Paints%20.%22%20OR%20%22Axis%20Bank%20.%22)%20sourcelang%3Aenglish&mode=artlist&maxrecords=250&format=json&sort=datedesc&timespan=14d",
+   "status": 0,
+   "ok": false,
+   "ms": 10494,
+   "message": "fetch failed",
+   "at": "2026-12-24T19:32:38.080Z"
+  },
+  {
+   "source": "gdelt",
+   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(%22BSE%20.%22%20OR%20%22Bajaj%20Auto%20.%22%20OR%20%22Bajaj%20Finance%20.%22%20OR%20%22Bajaj%20Finserv%20.%22%20OR%20%22Bharat%20Electronics%20.%22)%20sourcelang%3Aenglish&mode=artlist&maxrecords=250&format=json&sort=datedesc&timespan=14d",
    "status": 429,
    "ok": false,
-   "ms": 11684,
+   "ms": 12956,
    "message": "Too Many Requests Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/. For trend analysis, please see our daily newslet",
-   "at": "2026-12-23T19:37:29.633Z"
+   "at": "2026-12-24T19:32:51.036Z"
+  },
+  {
+   "source": "gdelt",
+   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(%22BSE%20.%22%20OR%20%22Bajaj%20Auto%20.%22%20OR%20%22Bajaj%20Finance%20.%22%20OR%20%22Bajaj%20Finserv%20.%22%20OR%20%22Bharat%20Electronics%20.%22)%20sourcelang%3Aenglish&mode=artlist&maxrecords=250&format=json&sort=datedesc&timespan=14d",
+   "status": 429,
+   "ok": false,
+   "ms": 12712,
+   "message": "Too Many Requests Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/. For trend analysis, please see our daily newslet",
+   "at": "2026-12-24T19:33:18.759Z"
   },
   {
    "source": "gdelt",
    "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(%22Bharti%20Airtel%20.%22%20OR%20%22Cipla%20.%22%20OR%20%22Coal%20India%20.%22%20OR%20%22Dr.%20Reddy's%20Laboratories%20.%22%20OR%20%22Eicher%20Motors%20.%22)%20sourcelang%3Aenglish&mode=artlist&maxrecords=250&format=json&sort=datedesc&timespan=14d",
    "status": 429,
    "ok": false,
-   "ms": 12574,
+   "ms": 11708,
    "message": "Too Many Requests Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/. For trend analysis, please see our daily newslet",
-   "at": "2026-12-23T19:38:08.559Z"
+   "at": "2026-12-24T19:33:30.467Z"
   },
   {
    "source": "gdelt",
    "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(%22Bharti%20Airtel%20.%22%20OR%20%22Cipla%20.%22%20OR%20%22Coal%20India%20.%22%20OR%20%22Dr.%20Reddy's%20Laboratories%20.%22%20OR%20%22Eicher%20Motors%20.%22)%20sourcelang%3Aenglish&mode=artlist&maxrecords=250&format=json&sort=datedesc&timespan=14d",
-   "status": 429,
+   "status": 0,
    "ok": false,
-   "ms": 11487,
-   "message": "Too Many Requests Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/. For trend analysis, please see our daily newslet",
-   "at": "2026-12-23T19:38:35.058Z"
+   "ms": 10494,
+   "message": "fetch failed",
+   "at": "2026-12-24T19:33:55.972Z"
   },
   {
    "source": "gdelt",
    "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(%22Eternal%20.%22%20OR%20%22Grasim%20Industries%20.%22%20OR%20%22HCL%20Technologies%20.%22%20OR%20%22HDFC%20Bank%20.%22%20OR%20%22HDFC%20Life%20Insurance%20.%22)%20sourcelang%3Aenglish&mode=artlist&maxrecords=250&format=json&sort=datedesc&timespan=14d",
-   "status": 429,
+   "status": 0,
    "ok": false,
-   "ms": 12487,
-   "message": "Too Many Requests Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/. For trend analysis, please see our daily newslet",
-   "at": "2026-12-23T19:38:47.545Z"
-  },
-  {
-   "source": "gdelt",
-   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(%22Eternal%20.%22%20OR%20%22Grasim%20Industries%20.%22%20OR%20%22HCL%20Technologies%20.%22%20OR%20%22HDFC%20Bank%20.%22%20OR%20%22HDFC%20Life%20Insurance%20.%22)%20sourcelang%3Aenglish&mode=artlist&maxrecords=250&format=json&sort=datedesc&timespan=14d",
-   "status": 429,
-   "ok": false,
-   "ms": 11766,
-   "message": "Too Many Requests Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/. For trend analysis, please see our daily newslet",
-   "at": "2026-12-23T19:39:14.320Z"
+   "ms": 10494,
+   "message": "fetch failed",
+   "at": "2026-12-24T19:34:06.466Z"
   },
   {
    "source": "gdelt",
    "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(%22Hindalco%20Industries%20.%22%20OR%20%22Hindustan%20Unilever%20.%22%20OR%20%22ICICI%20Bank%20.%22%20OR%20%22ITC%20.%22%20OR%20%22Infosys%20.%22)%20sourcelang%3Aenglish&mode=artlist&maxrecords=250&format=json&sort=datedesc&timespan=14d",
    "status": 429,
    "ok": false,
-   "ms": 10825,
+   "ms": 10857,
    "message": "Too Many Requests Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/. For trend analysis, please see our daily newslet",
-   "at": "2026-12-23T19:39:25.145Z"
+   "at": "2026-12-24T19:34:49.431Z"
   },
   {
    "source": "gdelt",
-   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(%22Hindalco%20Industries%20.%22%20OR%20%22Hindustan%20Unilever%20.%22%20OR%20%22ICICI%20Bank%20.%22%20OR%20%22ITC%20.%22%20OR%20%22Infosys%20.%22)%20sourcelang%3Aenglish&mode=artlist&maxrecords=250&format=json&sort=datedesc&timespan=14d",
+   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(%22Mahindra%20%26%20Mahindra%20.%22%20OR%20%22Maruti%20Suzuki%20India%20.%22%20OR%20%22Max%20Healthcare%20Institute%20.%22%20OR%20%22NTPC%20.%22%20OR%20%22Nestle%20India%20.%22)%20sourcelang%3Aenglish&mode=artlist&maxrecords=250&format=json&sort=datedesc&timespan=14d",
+   "status": 0,
+   "ok": false,
+   "ms": 10479,
+   "message": "fetch failed",
+   "at": "2026-12-24T19:35:47.737Z"
+  },
+  {
+   "source": "gdelt",
+   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(%22Mahindra%20%26%20Mahindra%20.%22%20OR%20%22Maruti%20Suzuki%20India%20.%22%20OR%20%22Max%20Healthcare%20Institute%20.%22%20OR%20%22NTPC%20.%22%20OR%20%22Nestle%20India%20.%22)%20sourcelang%3Aenglish&mode=artlist&maxrecords=250&format=json&sort=datedesc&timespan=14d",
    "status": 429,
    "ok": false,
-   "ms": 11384,
+   "ms": 11864,
    "message": "Too Many Requests Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/. For trend analysis, please see our daily newslet",
-   "at": "2026-12-23T19:39:51.536Z"
+   "at": "2026-12-24T19:36:14.617Z"
   },
   {
-   "source": "gnews",
-   "url": "https://gnews.io/api/v4/search?q=%22Adani%20Ports%20and%20Special%20Economic%20Zone%20.%22&lang=en&country=in&max=10&sortby=publishedAt&apikey=***",
+   "source": "gdelt",
+   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(%22Tata%20Steel%20.%22%20OR%20%22Tech%20Mahindra%20.%22%20OR%20%22Titan%20.%22%20OR%20%22Trent%20.%22%20OR%20%22UltraTech%20Cement%20.%22)%20sourcelang%3Aenglish&mode=artlist&maxrecords=250&format=json&sort=datedesc&timespan=14d",
    "status": 429,
    "ok": false,
-   "ms": 79,
-   "message": "Too Many Requests {\"errors\":[\"You sent too many requests per second, so this request was blocked. Wait 1 second, then retry more slowly: the rate limit of each plan is on https://gnews.io/docs/error-handling#too-many-requests\"]}",
-   "at": "2026-12-23T19:39:52.818Z"
+   "ms": 12108,
+   "message": "Too Many Requests Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/. For trend analysis, please see our daily newslet",
+   "at": "2026-12-24T19:36:58.665Z"
+  },
+  {
+   "source": "gdelt",
+   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(%22Tata%20Steel%20.%22%20OR%20%22Tech%20Mahindra%20.%22%20OR%20%22Titan%20.%22%20OR%20%22Trent%20.%22%20OR%20%22UltraTech%20Cement%20.%22)%20sourcelang%3Aenglish&mode=artlist&maxrecords=250&format=json&sort=datedesc&timespan=14d",
+   "status": 429,
+   "ok": false,
+   "ms": 13012,
+   "message": "Too Many Requests Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/. For trend analysis, please see our daily newslet",
+   "at": "2026-12-24T19:37:26.689Z"
+  },
+  {
+   "source": "gdelt",
+   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(%22steel%20prices%22%20OR%20%22iron%20ore%22%20OR%20%22aluminium%20prices%22%20OR%20%22copper%20prices%22)%20sourcelang%3Aenglish&mode=artlist&maxrecords=12&format=json&sort=datedesc&timespan=7d",
+   "status": 429,
+   "ok": false,
+   "ms": 11426,
+   "message": "Too Many Requests Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/. For trend analysis, please see our daily newslet",
+   "at": "2026-12-24T19:37:38.115Z"
+  },
+  {
+   "source": "gdelt",
+   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(%22steel%20prices%22%20OR%20%22iron%20ore%22%20OR%20%22aluminium%20prices%22%20OR%20%22copper%20prices%22)%20sourcelang%3Aenglish&mode=artlist&maxrecords=12&format=json&sort=datedesc&timespan=7d",
+   "status": 429,
+   "ok": false,
+   "ms": 12011,
+   "message": "Too Many Requests Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/. For trend analysis, please see our daily newslet",
+   "at": "2026-12-24T19:38:05.138Z"
+  },
+  {
+   "source": "gdelt",
+   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(%22US%20FDA%22%20(India%20OR%20Indian)%20(warning%20OR%20approval%20OR%20inspection))%20sourcelang%3Aenglish&mode=artlist&maxrecords=12&format=json&sort=datedesc&timespan=7d",
+   "status": 429,
+   "ok": false,
+   "ms": 10997,
+   "message": "Too Many Requests Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/. For trend analysis, please see our daily newslet",
+   "at": "2026-12-24T19:38:27.954Z"
+  },
+  {
+   "source": "gdelt",
+   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(%22US%20FDA%22%20(India%20OR%20Indian)%20(warning%20OR%20approval%20OR%20inspection))%20sourcelang%3Aenglish&mode=artlist&maxrecords=12&format=json&sort=datedesc&timespan=7d",
+   "status": 429,
+   "ok": false,
+   "ms": 10033,
+   "message": "Too Many Requests Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/. For trend analysis, please see our daily newslet",
+   "at": "2026-12-24T19:38:52.999Z"
   },
   {
    "source": "gemini",
    "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
    "status": 503,
    "ok": false,
-   "ms": 1725,
+   "ms": 1088,
    "message": "Service Unavailable { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
-   "at": "2026-12-23T19:41:02.289Z"
+   "at": "2026-12-24T19:42:01.724Z"
   },
   {
    "source": "gemini",
    "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
    "status": 503,
    "ok": false,
-   "ms": 756,
+   "ms": 592,
    "message": "Service Unavailable { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
-   "at": "2026-12-23T19:41:07.820Z"
+   "at": "2026-12-24T19:44:06.565Z"
   },
   {
    "source": "gemini",
    "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
    "status": 503,
    "ok": false,
-   "ms": 553,
+   "ms": 2268,
    "message": "Service Unavailable { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
-   "at": "2026-12-23T19:41:41.317Z"
-  },
-  {
-   "source": "gemini",
-   "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
-   "status": 503,
-   "ok": false,
-   "ms": 1751,
-   "message": "Service Unavailable { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
-   "at": "2026-12-23T19:41:49.016Z"
-  },
-  {
-   "source": "gemini",
-   "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
-   "status": 503,
-   "ok": false,
-   "ms": 726,
-   "message": "Service Unavailable { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
-   "at": "2026-12-23T19:41:54.489Z"
-  },
-  {
-   "source": "gemini",
-   "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
-   "status": 503,
-   "ok": false,
-   "ms": 843,
-   "message": "Service Unavailable { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
-   "at": "2026-12-23T19:42:22.583Z"
-  },
-  {
-   "source": "gemini",
-   "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
-   "status": 503,
-   "ok": false,
-   "ms": 976,
-   "message": "Service Unavailable { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
-   "at": "2026-12-23T19:42:48.716Z"
-  },
-  {
-   "source": "gemini",
-   "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
-   "status": 503,
-   "ok": false,
-   "ms": 5847,
-   "message": "Service Unavailable { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
-   "at": "2026-12-23T19:43:13.088Z"
-  },
-  {
-   "source": "gemini",
-   "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
-   "status": 503,
-   "ok": false,
-   "ms": 1262,
-   "message": "Service Unavailable { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
-   "at": "2026-12-23T19:43:15.850Z"
-  },
-  {
-   "source": "gemini",
-   "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
-   "status": 503,
-   "ok": false,
-   "ms": 2009,
-   "message": "Service Unavailable { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
-   "at": "2026-12-23T19:43:29.786Z"
-  },
-  {
-   "source": "gemini",
-   "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
-   "status": 503,
-   "ok": false,
-   "ms": 2423,
-   "message": "Service Unavailable { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
-   "at": "2026-12-23T19:43:49.703Z"
-  },
-  {
-   "source": "gemini",
-   "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
-   "status": 503,
-   "ok": false,
-   "ms": 555,
-   "message": "Service Unavailable { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
-   "at": "2026-12-23T19:43:54.332Z"
-  },
-  {
-   "source": "gemini",
-   "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
-   "status": 503,
-   "ok": false,
-   "ms": 1005,
-   "message": "Service Unavailable { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
-   "at": "2026-12-23T19:44:14.285Z"
-  },
-  {
-   "source": "gemini",
-   "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
-   "status": 503,
-   "ok": false,
-   "ms": 791,
-   "message": "Service Unavailable { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
-   "at": "2026-12-23T19:45:00.220Z"
-  },
-  {
-   "source": "gemini",
-   "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
-   "status": 503,
-   "ok": false,
-   "ms": 5474,
-   "message": "Service Unavailable { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
-   "at": "2026-12-23T19:45:11.404Z"
-  },
-  {
-   "source": "gemini",
-   "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
-   "status": 503,
-   "ok": false,
-   "ms": 2389,
-   "message": "Service Unavailable { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
-   "at": "2026-12-23T19:45:44.211Z"
-  },
-  {
-   "source": "gemini",
-   "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
-   "status": 503,
-   "ok": false,
-   "ms": 1170,
-   "message": "Service Unavailable { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
-   "at": "2026-12-23T19:45:49.491Z"
-  },
-  {
-   "source": "gemini",
-   "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
-   "status": 503,
-   "ok": false,
-   "ms": 1871,
-   "message": "Service Unavailable { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
-   "at": "2026-12-23T19:45:56.692Z"
-  },
-  {
-   "source": "gemini",
-   "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
-   "status": 503,
-   "ok": false,
-   "ms": 750,
-   "message": "Service Unavailable { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
-   "at": "2026-12-23T19:46:10.136Z"
-  },
-  {
-   "source": "gemini",
-   "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
-   "status": 503,
-   "ok": false,
-   "ms": 764,
-   "message": "Service Unavailable { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
-   "at": "2026-12-23T19:47:47.653Z"
+   "at": "2026-12-24T19:44:36.308Z"
   }
  ],
  "log": [
-  "Run #36 — model gemini-3.5-flash-lite, AI on, FRED on",
+  "Run #37 — model gemini-3.5-flash-lite, AI on, FRED on",
   "Universe: 50 NIFTY 50 constituents from NSE index file",
-  "Prices: 1 new session(s) added; latest 2026-12-23",
-  "Prices ready (latest 2026-12-23, backfill complete)",
-  "Indices: 169 rows (2026-12-23); SENSEX 82965.33",
+  "Prices: 1 new session(s) added; latest 2026-12-24",
+  "Prices ready (latest 2026-12-24, backfill complete)",
+  "Indices: 169 rows (2026-12-24); SENSEX 82179.2",
   "Macro: 11/11 indicators",
-  "F&O: 42932 contracts (2026-12-23); header: TradDt,BizDt,Sgmt,Src,FinInstrmTp,FinInstrmId,ISIN,TckrSymb,SctySrs,XpryDt,FininstrmActlXpryDt,StrkPric,OptnTp,FinInstrmNm,OpnPric,HghPric,LwPric,ClsPric,LastPr",
-  "Market news failed: HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset:",
-  "INFY: SEC 20-F fundamentals FY2025/FY2024/FY2023/FY2022/FY2021 (USD)",
-  "HDFCBANK: SEC 20-F fundamentals FY2025/FY2024/FY2023/FY2022/FY2021 (INR)",
-  "DRREDDY: SEC 20-F fundamentals FY2025/FY2024/FY2023/FY2022/FY2021 (INR)",
+  "F&O: 43279 contracts (2026-12-24); header: TradDt,BizDt,Sgmt,Src,FinInstrmTp,FinInstrmId,ISIN,TckrSymb,SctySrs,XpryDt,FininstrmActlXpryDt,StrkPric,OptnTp,FinInstrmNm,OpnPric,HghPric,LwPric,ClsPric,LastPr",
+  "Market news failed: fetch failed",
   "ADANIENT: fundamentals failed — HTTP 429 { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, ",
   "Fundamentals refreshed for 0 companies",
-  "GDELT batch 1 failed: HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset:",
-  "GDELT batch 3 failed: HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset:",
-  "GDELT batch 4 failed: HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset:",
-  "GDELT batch 5 failed: HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset:",
-  "GDELT batch 6 failed: news time budget reached",
-  "GDELT batch 7 failed: news time budget reached",
-  "GDELT batch 8 failed: news time budget reached",
-  "GDELT batch 9 failed: news time budget reached",
-  "GDELT batch 10 failed: news time budget reached",
-  "GDELT theme failed (\"steel prices\" OR \"iron ore\" OR \"alumini): news time budget reached",
-  "GDELT theme failed (China (steel OR \"property sector\" OR sti): news time budget reached",
-  "GDELT theme failed (\"US FDA\" (India OR Indian) (warning OR a): news time budget reached",
+  "GDELT batch 1 failed: fetch failed",
+  "GDELT batch 2 failed: HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset:",
+  "GDELT batch 3 failed: fetch failed",
+  "GDELT batch 7 failed: HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset:",
+  "GDELT batch 10 failed: HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset:",
+  "GDELT theme failed (\"steel prices\" OR \"iron ore\" OR \"alumini): HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset:",
+  "GDELT theme failed (China (steel OR \"property sector\" OR sti): GDELT: Parentheses may only be used around OR'd statements.",
+  "GDELT theme failed (\"US FDA\" (India OR Indian) (warning OR a): HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset:",
   "GDELT theme failed (\"generic drug\" prices US): news time budget reached",
   "GDELT theme failed (\"consumer demand\" India (durables OR app): news time budget reached",
   "GDELT theme failed (\"Reserve Bank of India\" (repo OR rate OR): news time budget reached",
@@ -428,59 +330,59 @@
   "GDELT theme failed (\"renewable energy\" India (auction OR tar): news time budget reached",
   "GDELT theme failed (\"Indian rupee\" (dollar OR forex)): news time budget reached",
   "GDELT theme failed (\"foreign investors\" India (stocks OR equ): news time budget reached",
-  "News: 1 GDELT queries ok, 36 failed; 0 items assigned",
+  "News: 5 GDELT queries ok, 32 failed; 18 items assigned",
   "GNews: 50 companies searched, 0 failed, 323 relevant articles",
-  "ADANIENT: short=STRONG SELL, swing=STRONG SELL, medium=SELL, long=INSUFFICIENT DATA | conf 47 | 60 news | Google Gemini",
-  "ADANIPORTS: short=SELL, swing=HOLD, medium=HOLD, long=INSUFFICIENT DATA | conf 47 | 16 news | deterministic template",
-  "APOLLOHOSP: short=BUY, swing=BUY, medium=BUY, long=INSUFFICIENT DATA | conf 47 | 3 news | Google Gemini",
-  "ASIANPAINT: short=HOLD, swing=HOLD, medium=INSUFFICIENT DATA, long=INSUFFICIENT DATA | conf 37 | 0 news | Google Gemini",
-  "AXISBANK: short=HOLD, swing=HOLD, medium=HOLD, long=INSUFFICIENT DATA | conf 47 | 60 news | deterministic template",
-  "BAJAJ-AUTO: short=SELL, swing=SELL, medium=SELL, long=INSUFFICIENT DATA | conf 47 | 44 news | Google Gemini",
-  "BAJAJFINSV: short=SELL, swing=SELL, medium=HOLD, long=INSUFFICIENT DATA | conf 47 | 27 news | deterministic template",
-  "BAJFINANCE: short=BUY, swing=BUY, medium=BUY, long=INSUFFICIENT DATA | conf 47 | 60 news | Google Gemini",
+  "ADANIENT: short=SELL, swing=SELL, medium=SELL, long=INSUFFICIENT DATA | conf 47 | 60 news | Google Gemini",
+  "ADANIPORTS: short=HOLD, swing=HOLD, medium=HOLD, long=INSUFFICIENT DATA | conf 47 | 15 news | Google Gemini",
+  "APOLLOHOSP: short=BUY, swing=BUY, medium=BUY, long=INSUFFICIENT DATA | conf 47 | 4 news | Google Gemini",
+  "ASIANPAINT: short=STRONG SELL, swing=SELL, medium=INSUFFICIENT DATA, long=INSUFFICIENT DATA | conf 37 | 0 news | Google Gemini",
+  "AXISBANK: short=HOLD, swing=HOLD, medium=SELL, long=INSUFFICIENT DATA | conf 47 | 60 news | Google Gemini",
+  "BAJAJ-AUTO: short=HOLD, swing=HOLD, medium=HOLD, long=INSUFFICIENT DATA | conf 47 | 47 news | Google Gemini",
+  "BAJAJFINSV: short=HOLD, swing=HOLD, medium=HOLD, long=INSUFFICIENT DATA | conf 47 | 27 news | Google Gemini",
+  "BAJFINANCE: short=HOLD, swing=HOLD, medium=HOLD, long=INSUFFICIENT DATA | conf 47 | 60 news | Google Gemini",
   "BEL: short=HOLD, swing=HOLD, medium=INSUFFICIENT DATA, long=INSUFFICIENT DATA | conf 37 | 0 news | Google Gemini",
-  "BHARTIARTL: short=SELL, swing=SELL, medium=HOLD, long=INSUFFICIENT DATA | conf 47 | 60 news | Google Gemini",
+  "BHARTIARTL: short=SELL, swing=SELL, medium=SELL, long=INSUFFICIENT DATA | conf 47 | 60 news | Google Gemini",
   "BSE: short=STRONG BUY, swing=BUY, medium=INSUFFICIENT DATA, long=INSUFFICIENT DATA | conf 37 | 0 news | Google Gemini",
-  "CIPLA: short=STRONG BUY, swing=STRONG BUY, medium=BUY, long=INSUFFICIENT DATA | conf 47 | 30 news | Google Gemini",
+  "CIPLA: short=STRONG BUY, swing=STRONG BUY, medium=BUY, long=INSUFFICIENT DATA | conf 47 | 33 news | Google Gemini",
   "COALINDIA: short=STRONG SELL, swing=SELL, medium=INSUFFICIENT DATA, long=INSUFFICIENT DATA | conf 37 | 1 news | Google Gemini",
-  "DRREDDY: short=BUY, swing=BUY, medium=BUY, long=BUY | conf 61 | 0 news | Google Gemini",
-  "EICHERMOT: short=BUY, swing=BUY, medium=BUY, long=INSUFFICIENT DATA | conf 47 | 24 news | Google Gemini",
-  "ETERNAL: short=BUY, swing=BUY, medium=BUY, long=INSUFFICIENT DATA | conf 47 | 60 news | deterministic template",
-  "GRASIM: short=SELL, swing=HOLD, medium=INSUFFICIENT DATA, long=INSUFFICIENT DATA | conf 37 | 0 news | Google Gemini",
-  "HCLTECH: short=HOLD, swing=HOLD, medium=INSUFFICIENT DATA, long=INSUFFICIENT DATA | conf 37 | 0 news | Google Gemini",
+  "DRREDDY: short=HOLD, swing=BUY, medium=BUY, long=BUY | conf 61 | 0 news | Google Gemini",
+  "EICHERMOT: short=BUY, swing=BUY, medium=BUY, long=INSUFFICIENT DATA | conf 47 | 34 news | Google Gemini",
+  "ETERNAL: short=BUY, swing=BUY, medium=BUY, long=INSUFFICIENT DATA | conf 47 | 60 news | Google Gemini",
+  "GRASIM: short=HOLD, swing=HOLD, medium=INSUFFICIENT DATA, long=INSUFFICIENT DATA | conf 37 | 0 news | Google Gemini",
+  "HCLTECH: short=SELL, swing=SELL, medium=INSUFFICIENT DATA, long=INSUFFICIENT DATA | conf 37 | 0 news | Google Gemini",
   "HDFCBANK: short=HOLD, swing=HOLD, medium=BUY, long=BUY | conf 78 | 60 news | Google Gemini",
-  "HDFCLIFE: short=HOLD, swing=HOLD, medium=HOLD, long=INSUFFICIENT DATA | conf 47 | 17 news | deterministic template",
-  "HINDALCO: short=SELL, swing=SELL, medium=SELL, long=INSUFFICIENT DATA | conf 47 | 42 news | Google Gemini",
-  "HINDUNILVR: short=BUY, swing=BUY, medium=INSUFFICIENT DATA, long=INSUFFICIENT DATA | conf 37 | 0 news | Google Gemini",
+  "HDFCLIFE: short=SELL, swing=SELL, medium=SELL, long=INSUFFICIENT DATA | conf 47 | 19 news | Google Gemini",
+  "HINDALCO: short=HOLD, swing=HOLD, medium=HOLD, long=INSUFFICIENT DATA | conf 47 | 31 news | Google Gemini",
+  "HINDUNILVR: short=HOLD, swing=HOLD, medium=INSUFFICIENT DATA, long=INSUFFICIENT DATA | conf 37 | 0 news | Google Gemini",
   "ICICIBANK: short=HOLD, swing=HOLD, medium=HOLD, long=INSUFFICIENT DATA | conf 47 | 60 news | Google Gemini",
   "INDIGO: short=HOLD, swing=HOLD, medium=HOLD, long=INSUFFICIENT DATA | conf 47 | 31 news | Google Gemini",
   "INFY: short=SELL, swing=SELL, medium=HOLD, long=HOLD | conf 69 | 60 news | Google Gemini",
-  "ITC: short=HOLD, swing=HOLD, medium=INSUFFICIENT DATA, long=INSUFFICIENT DATA | conf 37 | 0 news | Google Gemini",
+  "ITC: short=SELL, swing=SELL, medium=INSUFFICIENT DATA, long=INSUFFICIENT DATA | conf 37 | 0 news | Google Gemini",
   "JIOFIN: short=STRONG SELL, swing=SELL, medium=INSUFFICIENT DATA, long=INSUFFICIENT DATA | conf 37 | 0 news | Google Gemini",
-  "JSWSTEEL: short=HOLD, swing=HOLD, medium=HOLD, long=INSUFFICIENT DATA | conf 47 | 32 news | Google Gemini",
-  "KOTAKBANK: short=SELL, swing=SELL, medium=SELL, long=INSUFFICIENT DATA | conf 47 | 60 news | deterministic template",
-  "LT: short=STRONG BUY, swing=STRONG BUY, medium=BUY, long=INSUFFICIENT DATA | conf 47 | 53 news | Google Gemini",
-  "M&M: short=BUY, swing=BUY, medium=BUY, long=INSUFFICIENT DATA | conf 47 | 50 news | Google Gemini",
+  "JSWSTEEL: short=HOLD, swing=HOLD, medium=HOLD, long=INSUFFICIENT DATA | conf 47 | 22 news | Google Gemini",
+  "KOTAKBANK: short=SELL, swing=SELL, medium=SELL, long=INSUFFICIENT DATA | conf 47 | 60 news | Google Gemini",
+  "LT: short=BUY, swing=BUY, medium=BUY, long=INSUFFICIENT DATA | conf 47 | 55 news | Google Gemini",
+  "M&M: short=HOLD, swing=HOLD, medium=HOLD, long=INSUFFICIENT DATA | conf 47 | 49 news | Google Gemini",
   "MARUTI: short=SELL, swing=SELL, medium=SELL, long=INSUFFICIENT DATA | conf 47 | 21 news | Google Gemini",
   "MAXHEALTH: short=HOLD, swing=HOLD, medium=INSUFFICIENT DATA, long=INSUFFICIENT DATA | conf 37 | 0 news | Google Gemini",
-  "NESTLEIND: short=SELL, swing=SELL, medium=SELL, long=INSUFFICIENT DATA | conf 47 | 14 news | deterministic template",
-  "NTPC: short=SELL, swing=SELL, medium=HOLD, long=INSUFFICIENT DATA | conf 47 | 60 news | Google Gemini",
+  "NESTLEIND: short=SELL, swing=SELL, medium=SELL, long=INSUFFICIENT DATA | conf 47 | 15 news | Google Gemini",
+  "NTPC: short=SELL, swing=SELL, medium=SELL, long=INSUFFICIENT DATA | conf 47 | 60 news | Google Gemini",
   "ONGC: short=STRONG SELL, swing=SELL, medium=INSUFFICIENT DATA, long=INSUFFICIENT DATA | conf 37 | 0 news | Google Gemini",
   "POWERGRID: short=HOLD, swing=HOLD, medium=INSUFFICIENT DATA, long=INSUFFICIENT DATA | conf 37 | 0 news | Google Gemini",
   "RELIANCE: short=STRONG SELL, swing=STRONG SELL, medium=SELL, long=INSUFFICIENT DATA | conf 47 | 60 news | Google Gemini",
   "SBILIFE: short=STRONG SELL, swing=SELL, medium=INSUFFICIENT DATA, long=INSUFFICIENT DATA | conf 37 | 0 news | Google Gemini",
   "SBIN: short=HOLD, swing=HOLD, medium=HOLD, long=INSUFFICIENT DATA | conf 47 | 60 news | Google Gemini",
-  "SHRIRAMFIN: short=SELL, swing=SELL, medium=SELL, long=INSUFFICIENT DATA | conf 47 | 45 news | Google Gemini",
+  "SHRIRAMFIN: short=STRONG SELL, swing=STRONG SELL, medium=SELL, long=INSUFFICIENT DATA | conf 47 | 46 news | Google Gemini",
   "SUNPHARMA: short=STRONG BUY, swing=BUY, medium=INSUFFICIENT DATA, long=INSUFFICIENT DATA | conf 37 | 0 news | Google Gemini",
-  "TATACONSUM: short=BUY, swing=BUY, medium=BUY, long=INSUFFICIENT DATA | conf 47 | 19 news | Google Gemini",
-  "TATASTEEL: short=SELL, swing=SELL, medium=SELL, long=INSUFFICIENT DATA | conf 47 | 60 news | Google Gemini",
-  "TCS: short=HOLD, swing=HOLD, medium=HOLD, long=INSUFFICIENT DATA | conf 47 | 38 news | Google Gemini",
+  "TATACONSUM: short=HOLD, swing=HOLD, medium=HOLD, long=INSUFFICIENT DATA | conf 47 | 22 news | Google Gemini",
+  "TATASTEEL: short=STRONG SELL, swing=SELL, medium=SELL, long=INSUFFICIENT DATA | conf 47 | 60 news | Google Gemini",
+  "TCS: short=SELL, swing=SELL, medium=SELL, long=INSUFFICIENT DATA | conf 47 | 42 news | Google Gemini",
   "TECHM: short=STRONG SELL, swing=STRONG SELL, medium=SELL, long=INSUFFICIENT DATA | conf 47 | 60 news | Google Gemini",
-  "TITAN: short=STRONG BUY, swing=STRONG BUY, medium=BUY, long=INSUFFICIENT DATA | conf 47 | 60 news | Google Gemini",
-  "TMPV: short=STRONG SELL, swing=STRONG SELL, medium=SELL, long=INSUFFICIENT DATA | conf 47 | 58 news | Google Gemini",
+  "TITAN: short=BUY, swing=BUY, medium=BUY, long=INSUFFICIENT DATA | conf 47 | 60 news | Google Gemini",
+  "TMPV: short=STRONG SELL, swing=STRONG SELL, medium=SELL, long=INSUFFICIENT DATA | conf 47 | 47 news | Google Gemini",
   "TRENT: short=HOLD, swing=HOLD, medium=HOLD, long=INSUFFICIENT DATA | conf 47 | 60 news | Google Gemini",
-  "ULTRACEMCO: short=BUY, swing=BUY, medium=BUY, long=INSUFFICIENT DATA | conf 47 | 39 news | Google Gemini",
-  "NSE feeds: announcements: Online_announcements.xml (2 items); financialResults: Financial_Results.xml (3 items); boardMeetings: Board_Meetings.xml (0 items); corporateActions: Corporate_action.xml (4 items); annualReports: Annual_Reports.xml (20 items)"
+  "ULTRACEMCO: short=HOLD, swing=HOLD, medium=HOLD, long=INSUFFICIENT DATA | conf 47 | 40 news | Google Gemini",
+  "NSE feeds: announcements: Online_announcements.xml (4 items); financialResults: Financial_Results.xml (3 items); boardMeetings: Board_Meetings.xml (0 items); corporateActions: Corporate_action.xml (4 items); annualReports: Annual_Reports.xml (20 items)"
  ],
- "minutes": 12.09
+ "minutes": 14.74
 }
